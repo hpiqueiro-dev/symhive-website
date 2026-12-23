@@ -32,7 +32,7 @@ const pt: PrivacyContent = {
     items: [
       { label: 'Denominação', value: null },
       { label: 'NIF', value: null },
-      { label: 'Morada', value: null },
+      { label: 'Morada', value: 'UPTEC - Rua Alfredo Allen, 455/461, 4200-135 Porto' },
       { label: 'Email', value: null },
     ],
   },
@@ -101,7 +101,7 @@ const en: PrivacyContent = {
     items: [
       { label: 'Company name', value: null },
       { label: 'Tax number (NIF)', value: null },
-      { label: 'Address', value: null },
+      { label: 'Address', value: 'UPTEC - Rua Alfredo Allen, 455/461, 4200-135 Porto' },
       { label: 'Email', value: null },
     ],
   },
