@@ -43,7 +43,7 @@ const icons: Record<ContactType, string> = {
             {item.value
               ? item.href
                 ? <a href={item.href} target={item.type === 'linkedin' ? '_blank' : undefined} rel={item.type === 'linkedin' ? 'noopener' : undefined}>{item.value}</a>
-                : <span>{item.value}</span>
+                : <span class:list={{ 'pending-value': item.type === 'linkedin' }}>{item.value}</span>
               : <span class="pending-value">{contacts.pending}</span>}
           </span>
         </li>
