@@ -16,7 +16,7 @@ const items = contacts.items.map((item) => {
   const href = !value
     ? undefined
     : item.href ??
-      (item.type === 'email' ? `mailto:${value}` : item.type === 'phone' ? `tel:${value.replace(/\s/g, '')}` : item.type === 'linkedin' ? value : undefined);
+      (item.type === 'email' ? `mailto:${value}` : item.type === 'phone' ? `tel:${value.replace(/\s/g, '')}` : item.type === 'linkedin' && value.startsWith('http') ? value : undefined);
   return { ...item, value, href };
 });
 
