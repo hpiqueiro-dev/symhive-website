@@ -626,6 +626,7 @@ details > summary::-webkit-details-marker { display: none; }
 .contact-text a, .contact-text span { overflow-wrap: anywhere; color: var(--ink); font-size: 15.5px; text-decoration: none; }
 .contact-text a:hover { color: var(--cyan); }
 .contact-text .pending-value { color: var(--faint); }
+.contact-text span, .legal-page dd { white-space: pre-line; }
 @media (max-width: 600px) { .contact-list { grid-template-columns: minmax(0, 1fr); } }
 
 /* Política de privacidade: texto legal numa coluna de leitura. */
