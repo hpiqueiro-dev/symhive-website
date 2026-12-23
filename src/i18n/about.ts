@@ -105,7 +105,7 @@ const pt: AboutContent = {
     items: [
       { type: 'email', label: 'Email', value: null },
       { type: 'phone', label: 'Telefone', value: null },
-      { type: 'address', label: 'Morada', value: 'UPTEC - Rua Alfredo Allen, 455/461, 4200-135 Porto' },
+      { type: 'address', label: 'Morada', value: 'UPTEC\nRua Alfredo Allen, 455/461, 4200-135 Porto' },
       { type: 'linkedin', label: 'LinkedIn', value: 'Em breve' },
     ],
   },
@@ -164,7 +164,7 @@ const en: AboutContent = {
     items: [
       { type: 'email', label: 'Email', value: null },
       { type: 'phone', label: 'Phone', value: null },
-      { type: 'address', label: 'Address', value: 'UPTEC - Rua Alfredo Allen, 455/461, 4200-135 Porto' },
+      { type: 'address', label: 'Address', value: 'UPTEC\nRua Alfredo Allen, 455/461, 4200-135 Porto' },
       { type: 'linkedin', label: 'LinkedIn', value: 'Coming soon' },
     ],
   },
